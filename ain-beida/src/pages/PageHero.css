@@ -1,0 +1,17 @@
+/* PageHero.css — shared by all inner pages */
+.page-hero {
+  background: var(--green-800);
+  color: var(--white);
+  padding: 2.5rem 0 2rem;
+}
+
+.page-hero-title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.page-hero-sub {
+  font-size: 13.5px;
+  opacity: 0.8;
+}

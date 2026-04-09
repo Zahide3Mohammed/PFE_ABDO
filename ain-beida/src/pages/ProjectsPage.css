@@ -1,0 +1,79 @@
+.projects-summary-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.summary-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.summary-num {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.summary-label {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.summary-sep {
+  width: 1px;
+  height: 28px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* FILTER BAR */
+.filter-bar-wrap {
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-100);
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 99;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: var(--gray-100);
+  border: 1px solid transparent;
+  color: var(--gray-700);
+  padding: 7px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-arabic);
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.filter-btn:hover {
+  background: var(--green-50);
+  border-color: var(--green-200);
+  color: var(--green-800);
+}
+
+.filter-btn.active {
+  background: var(--green-800);
+  color: var(--white);
+  border-color: var(--green-800);
+  font-weight: 700;
+}
+
+.filter-count {
+  margin-right: auto;
+  font-size: 12px;
+  color: var(--gray-500);
+}

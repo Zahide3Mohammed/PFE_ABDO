@@ -1,0 +1,74 @@
+.service-card {
+  cursor: default;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.service-card.expanded {
+  border-color: var(--green-200);
+  background: var(--green-50);
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  gap: 8px;
+  user-select: none;
+}
+
+.toggle-icon {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: var(--green-600);
+  padding: 4px;
+  border-radius: 4px;
+  transition: transform 0.25s;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+}
+
+.toggle-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.service-tasks {
+  list-style: none;
+  margin-top: 12px;
+  border-top: 1px solid var(--green-100);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  animation: fadeSlide 0.2s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.service-tasks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--gray-700);
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  line-height: 1.55;
+}
+
+.service-tasks li:last-child {
+  border-bottom: none;
+}
+
+.task-arrow {
+  color: var(--green-600);
+  font-size: 15px;
+  font-weight: 700;
+  flex-shrink: 0;
+  line-height: 1.4;
+}
